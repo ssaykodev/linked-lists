@@ -102,5 +102,8 @@ public class Main {
         System.out.println("TAIL:    " + list.getTail().data);
         System.out.println("Tamaño:  " + list.getSize());
         System.out.println("¿Vacía?: " + list.isEmpty());
+
+        // My signature B)
+        System.out.println("Made by SSAYKO");
     }
 }
